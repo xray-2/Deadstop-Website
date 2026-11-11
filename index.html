@@ -23,7 +23,7 @@ window.DEADSTOP = {
   appStoreURL: "",
 
   /* 2. The support address printed in the legal pages and the footer. */
-  contactEmail: "sr.graphicdesign@gmail.com",
+  contactEmail: "sr.graphicdesign01@gmail.com",
 
   /* 3. The legal name App Review and your EULA identify as the developer. */
   legalEntity: "Shreyas Rao",
@@ -711,11 +711,11 @@ html[data-view="support"] #page-support { display: block; }
           </p>
         </div>
         <div class="card feature fade-up">
-          <span class="label">Arrival <span class="pro-tag">Pro</span></span>
+          <span class="label">Arrival</span>
           <h3>Starts when you walk in</h3>
           <p>
-            Deadstop notices when you get to your gym and offers to start
-            your session. Your gym's location stays on your phone and is
+            Deadstop notices when you get to your gym and sends a notification
+            you can tap to start your session. Your gym's location stays on your phone and is
             never sent anywhere.
           </p>
         </div>
@@ -729,10 +729,11 @@ html[data-view="support"] #page-support { display: block; }
         </div>
         <div class="card feature fade-up">
           <span class="label">Privacy</span>
-          <h3>Nothing leaves your phone</h3>
+          <h3>Your training stays on your phone</h3>
           <p>
-            No account, no sign-in, no analytics, no ads. Your training, your
-            app choices, and your health data all stay on your device.
+            No account, no sign-in, no ads. Your training, your app choices,
+            and your health data stay on your device. Only your subscription
+            status is handled by Apple and RevenueCat.
           </p>
         </div>
       </div>
@@ -780,12 +781,13 @@ html[data-view="support"] #page-support { display: block; }
       <p>
         We do not use analytics, advertising or tracking software of any kind. We
         do not sell or share personal information, and we never build a profile of
-        you. The only information that leaves your device is the purchase record
+        you. The only information that leaves your device is the subscription and technical record
         Apple and our payment provider need in order to know that your
-        subscription is active.
+        subscription is active, and your one-tap answer to where you heard
+        about Deadstop.
       </p>
       <p>
-        This policy explains that in full: what stays on the device, the one thing
+        This policy explains that in full: what stays on the device, the little
         that doesn't, and the rights you have either way.
       </p>
     </div>
@@ -823,7 +825,7 @@ html[data-view="support"] #page-support { display: block; }
         <li><strong>No account.</strong> You never create one, and we have nothing to attach data to.</li>
         <li><strong>No analytics or tracking.</strong> The app contains no analytics SDK, no advertising SDK, and no tracking technology. We do not track you across apps or websites, and we do not ask for permission to, because we have no use for it.</li>
         <li><strong>No sale or sharing.</strong> We do not sell personal information, share it for cross-context behavioural advertising, or provide it to data brokers.</li>
-        <li><strong>One exception, and it is Apple's.</strong> Buying Deadstop Pro creates a purchase record handled by Apple and by RevenueCat, our subscription provider. That record is described in section 07.</li>
+        <li><strong>Two small exceptions.</strong> Buying Deadstop Pro creates a purchase record handled by Apple and by RevenueCat, our subscription provider. And the answer you pick during setup to "Where did you hear about Deadstop?" is stored with RevenueCat under the same anonymous identifier. Both are described in section 07.</li>
       </ul>
     </section>
 
@@ -874,7 +876,8 @@ html[data-view="support"] #page-support { display: block; }
           does not transmit, log, sell or analyse your app selections or your
           device usage. It is never used for advertising, profiling, market
           research or any secondary purpose. It is used for one thing: applying
-          and lifting the restriction you asked for, while you train.
+          and lifting the restrictions you asked for, which apply while you train and, if you
+          switch on Earn scroll time, to a second group of apps until you log sets.
         </p>
       </div>
 
@@ -904,13 +907,18 @@ html[data-view="support"] #page-support { display: block; }
         Each finished session is saved to Apple Health as a strength training
         workout, with its start time, end time and duration, so it appears in
         Fitness and counts toward your activity rings like any other workout.
+        The workout also carries Deadstop's own metadata (day name, rest
+        prescribed and taken, muscle groups, and the reps and weight you logged
+        per set), and the 1 to 10 effort rating if you give one.
       </p>
       <h4>What it reads</h4>
       <p>
-        Deadstop reads resting heart rate, heart rate variability, sleep and body
-        mass, and displays them alongside your rest data so recovery and training
+        Deadstop reads resting heart rate, heart rate variability, sleep, body
+        mass, exercise minutes, and strength workouts recorded by other apps or
+        your watch (to fill in your training map), and displays them alongside your rest data so recovery and training
         can be read together. These values are fetched from HealthKit for display
-        and are never uploaded.
+        and are never uploaded. To draw the training map quickly, Deadstop keeps a
+        per-day total of outside workout minutes in its own storage on your phone.
       </p>
 
       <div class="callout">
@@ -938,7 +946,7 @@ html[data-view="support"] #page-support { display: block; }
     <section id="p-location">
       <h2><span class="n">05</span> Location</h2>
       <p>
-        Deadstop can start a session on its own when you arrive at your gym. To do
+        Deadstop can send you a notification when you arrive at your gym, and you tap it to start a session. To do
         that, you mark your gym once, and iOS watches for you entering that region.
       </p>
       <p>
@@ -959,13 +967,13 @@ html[data-view="support"] #page-support { display: block; }
     </section>
 
     <section id="p-notifications">
-      <h2><span class="n">06</span> Notifications and alarms</h2>
+      <h2><span class="n">06</span> Notifications</h2>
       <p>
         Deadstop's alerts for rest ending and for arriving at your gym are
-        <strong>local notifications and alarms scheduled on your device</strong>.
+        <strong>local notifications scheduled on your device</strong>.
         There is no push server, no push token, and nothing is sent over the
         network to deliver them. They are posted as time-sensitive so they can
-        reach you through Focus and silent mode, which matters when the phone is
+        reach you through Focus, which matters when the phone is
         in a pocket and a set is waiting.
       </p>
     </section>
@@ -981,18 +989,18 @@ html[data-view="support"] #page-support { display: block; }
       <p>
         To know whether your subscription is active, including across a reinstall
         or a new iPhone, Deadstop uses <strong>RevenueCat</strong>, a subscription
-        management provider, acting as our processor. When you purchase or restore,
-        RevenueCat receives:
+        management provider, acting as our processor. RevenueCat receives:
       </p>
       <ul>
         <li>A randomly generated anonymous identifier. Deadstop does not sign you in or supply your name, email address or Apple Account ID, so this identifier is not linked to your identity by us.</li>
         <li>The Apple-issued transaction receipt, which it validates with Apple: which product was bought, when, in which country's storefront, and whether it is still active.</li>
-        <li>Basic technical details of the purchase, such as app version, device platform and operating system version.</li>
+        <li>Basic technical details, such as app version, device platform, operating system version, the vendor identifier iOS gives this app, and the IP address of the request (used by RevenueCat for fraud prevention and country, not for tracking you).</li>
+        <li>Your answer to "Where did you hear about Deadstop?" from setup, such as "TikTok" or "Friend or training partner". We use it only to learn which channels bring people to the app, never to identify or contact you.</li>
       </ul>
       <p>
         This is the only information Deadstop transmits off your device, and it is
-        transmitted only when you purchase, restore, or the app checks whether your
-        entitlement is still valid. It contains no training data, no health data,
+        transmitted only after you answer that setup question, when you purchase or
+        restore, or when the app checks whether your entitlement is still valid. It contains no training data, no health data,
         no location and no Screen Time data. RevenueCat processes it on our behalf
         to operate the subscription, and its handling is described in RevenueCat's
         own privacy policy at
@@ -1048,7 +1056,7 @@ html[data-view="support"] #page-support { display: block; }
         Because your data lives on your device, <strong>you hold it and you delete
         it.</strong> Deleting Deadstop removes its stored data from your iPhone
         along with the app, and releases every Screen Time restriction it had
-        applied. Individual sessions can be deleted inside the app, your gym can be
+        applied. Your training history can be deleted from Settings, your gym can be
         removed, and Screen Time access can be handed back at any time from
         Settings.
       </p>
@@ -1080,7 +1088,7 @@ html[data-view="support"] #page-support { display: block; }
         In Deadstop these rights are mostly self-executing: the data is in your
         hands, on your device, and you can view, export or destroy it without
         asking us. For the purchase record, or to ask anything else, write to
-        <a class="js-mail" href="#">sr.graphicdesign@gmail.com</a> and we will respond
+        <a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a> and we will respond
         within thirty days. We do not charge for this and will not treat you
         differently for asking.
       </p>
@@ -1153,7 +1161,7 @@ html[data-view="support"] #page-support { display: block; }
         data controller for the purposes of this policy. Questions, requests and
         complaints all go to the same place:
       </p>
-      <p><a class="js-mail" href="#">sr.graphicdesign@gmail.com</a></p>
+      <p><a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a></p>
     </section>
 
     <div class="legal-foot">
@@ -1236,9 +1244,10 @@ html[data-view="support"] #page-support { display: block; }
       <p>
         Deadstop is an iPhone app that runs a rest timer between your working sets
         and, with your permission, uses Apple's Screen Time system to block apps
-        you have chosen while that timer runs. It also records your training, can
-        write finished sessions to Apple Health, and can start a session when you
-        arrive at a gym you have marked.
+        you have chosen while that timer runs, and, if you turn on Earn scroll time, a second group of apps you
+        choose until you earn time by logging sets. It also records your training, can
+        write finished sessions to Apple Health, and can notify you when you
+        arrive at a gym you have marked so you can start a session.
       </p>
       <p>
         Deadstop restricts your own device, at your own request. It is not a
@@ -1319,7 +1328,7 @@ html[data-view="support"] #page-support { display: block; }
         any time, and all restrictions lift.
       </p>
       <p>
-        Likewise, rest alerts depend on notification and alarm delivery by iOS, and
+        Likewise, rest alerts depend on notification delivery by iOS, and
         we cannot guarantee that any given alert arrives at a given moment.
       </p>
     </section>
@@ -1351,8 +1360,7 @@ html[data-view="support"] #page-support { display: block; }
       <h2><span class="n">07</span> Subscriptions &amp; billing</h2>
       <p>
         Deadstop is free to download and includes the rest timer at no cost.
-        <strong>Deadstop Pro</strong> unlocks app blocking, Scroll Seconds, gym
-        arrival and Stats. It is offered as:
+        <strong>Deadstop Pro</strong> unlocks app blocking, Scroll Seconds, earned scroll time and Stats. It is offered as:
       </p>
       <ul>
         <li><strong>Monthly</strong>, an auto-renewing subscription, US$4.99 per month, following a 1-week free trial.</li>
@@ -1393,13 +1401,14 @@ html[data-view="support"] #page-support { display: block; }
       </p>
       <p>
         <strong>Restoring.</strong> Purchases are tied to your Apple Account. Use
-        Restore Purchases in Deadstop's settings to recover Pro on a reinstall or
+        Restore Purchases in Deadstop's Settings (or on the paywall) to recover Pro on a reinstall or
         a new device.
       </p>
       <p>
         <strong>If Pro lapses.</strong> Blocking and the other Pro features stop.
-        Nothing is deleted, your training history stays on your device, and every
-        Screen Time restriction is released.
+        Nothing is deleted and your training history stays on your device. The
+        workout shield is released at the end of any session, and any
+        earned-time lock is released the next time you open Deadstop.
       </p>
       <p>
         Where you have a statutory right of withdrawal, for example as a consumer
@@ -1449,7 +1458,7 @@ html[data-view="support"] #page-support { display: block; }
       </p>
       <p>
         Support is available at
-        <a class="js-mail" href="#">sr.graphicdesign@gmail.com</a>. We provide it on a
+        <a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a>. We provide it on a
         reasonable-efforts basis and make no guarantee of a specific response time.
         We may change, suspend or discontinue any part of Deadstop, though we will
         not deliberately disable a paid feature you are entitled to during a period
@@ -1589,7 +1598,7 @@ html[data-view="support"] #page-support { display: block; }
         <strong>Contact.</strong> Deadstop is developed and published by
         <span class="js-entity">Shreyas Rao</span>. For questions about these terms,
         for support, or for the postal address for formal notices, write to
-        <a class="js-mail" href="#">sr.graphicdesign@gmail.com</a>.
+        <a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a>.
       </p>
     </section>
 
@@ -1623,7 +1632,7 @@ html[data-view="support"] #page-support { display: block; }
         If something's broken, confusing, or missing, the fastest way to reach
         us is email:
       </p>
-      <p><a class="js-mail" href="#">sr.graphicdesign@gmail.com</a></p>
+      <p><a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a></p>
     </div>
 
     <nav class="toc" aria-label="Contents">
@@ -1642,7 +1651,7 @@ html[data-view="support"] #page-support { display: block; }
     <section id="s-contact">
       <h2><span class="n">01</span> Contact us</h2>
       <p>
-        Email <a class="js-mail" href="#">sr.graphicdesign@gmail.com</a> for anything —
+        Email <a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a> for anything —
         a bug, a billing question, a request, or just confusion about how
         something works. Include your iOS version and, if it's a blocking
         problem, which apps or websites you selected. We answer on a
@@ -1737,7 +1746,7 @@ html[data-view="support"] #page-support { display: block; }
       <h2><span class="n">07</span> Feature requests &amp; bugs</h2>
       <p>
         We want to hear both. Email
-        <a class="js-mail" href="#">sr.graphicdesign@gmail.com</a> with what you'd
+        <a class="js-mail" href="#">sr.graphicdesign01@gmail.com</a> with what you'd
         like to see or what went wrong — screenshots and steps to reproduce
         help most with bugs.
       </p>
